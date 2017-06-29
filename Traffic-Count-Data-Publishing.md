@@ -1,5 +1,3 @@
-# About Traffic Count Data Publishing
-
 The traffic count data publishing tools load traffic count data collected from road tubes into a series of Esri ArcSDE feature classes as well as the [City of Austin's Open Data Portal](http://data.austintexas.gov).
 
 The general workflow of the processing is as follows:

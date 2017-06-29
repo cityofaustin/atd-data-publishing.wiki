@@ -27,7 +27,7 @@ The filename of each CSV report follows the pattern "data file name" +  "report 
 - RambleLn802BlkBDSpd.csv  <= Traffic Speed Report
 - RambleLn802BlkBDVol.csv  <= Traffic Volume Report
 
-### PYTHON DATA TRANSLATION
+### Python Data Translation
 A series of Python scripts translate the TimeMark traffic count reports into a database-ready schema. Those are:
 
 1. traffic_count_cls.py     <= translates classification reports
@@ -52,21 +52,15 @@ Where report_type is one of CLASSIFICATION, VOLUME, or SPEED.
 The translated traffic counts are merged into master tables located here:
 [path to data-friendly traffic count root directory]\MASTER_DATA\
 
-### FME DATABASE LOAD
-This work is ongoing. When complete
-
-Each FME workspace evaluates each row in each traffic count report and does the following:
-1. Determine if the record should written as INSERT or UPDATE (based on the rows ROW_ID attribute) 
-2. If the record is new, generate a unique primary key (TRAFFIC_COUNT_ID) for the row
-3. INSERT OR UPDATE the record in the corresponding feature class in traffic_count.gdb 
-4. Once all rows in the report have been processed, the report is moved to: G:\ATD\ATD_GIS\02_ENT_APPLICATIONS\TRAFFIC_COUNT\SOURCE_FILES\[report_type]\PROCESSED
+### FME Database Load
+TBD
 
 The FME server workspaces are maintained here:
-G:\ATD\ATD_GIS\02_ENT_APPLICATIONS\TRAFFIC_COUNT\FME
+
 
 ### GEODATAPUSH ArcSDE Synchronization
-TDB
+TBD
 
 ### DATABASE SCHEMA
 The database schema for each traffic count report type are available here:
-G:\ATD\ATD_GIS\02_ENT_APPLICATIONS\TRAFFIC_COUNT\SCHEMA
+[path to data-friendly traffic count root directory]\SCHEMA

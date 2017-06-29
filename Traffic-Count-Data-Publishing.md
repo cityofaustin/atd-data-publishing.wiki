@@ -11,7 +11,7 @@ The general workflow of the processing is as follows:
 
 The core components of the tool are described below.
 
-### SOURCE DATA
+### Source Data
 Traffic engineer technicians process raw traffic count data collected from road tubes using the TimeMark VIAS softare. Using the VIAS software, the engineers export three traffic count reports in CSV format, each of which corresponds to a downstream feature class on GISMAINT1. The three traffic count report types are:
 
 - Classification
@@ -23,18 +23,18 @@ Each traffic count report shares a common 'Data File' and 'Site Code' identifier
 
 The filename of each CSV report follows the pattern "data file name" +  "report type". For example, a traffic count with data file identifier "RambleLn802BlkBD" has three corresponding reports:
 
-- RambleLn802BlkBDCls.csv  << Traffic Classificaiton Report
-- RambleLn802BlkBDSpd.csv  << Traffic Speed Report
-- RambleLn802BlkBDVol.csv  << Traffic Volume Report
+- RambleLn802BlkBDCls.csv  <= Traffic Classificaiton Report
+- RambleLn802BlkBDSpd.csv  <= Traffic Speed Report
+- RambleLn802BlkBDVol.csv  <= Traffic Volume Report
 
 ### PYTHON DATA TRANSLATION
 A series of Python scripts translate the TimeMark traffic count reports into a database-ready schema. Those are:
 
-1. traffic_count_cls.py <= translates classification reports
-2. traffic_count_spd.py <= translates speed reports
-3. traffic_count_vol.py <= translates volme reports
-4. traffic_count_loader.py <= merges processed reports of any type into a master table
-5. traffic_count_pub.py <= publishes master data to data.austintexas.gov (in-progress)
+1. traffic_count_cls.py     <= translates classification reports
+2. traffic_count_spd.py     <= translates speed reports
+3. traffic_count_vol.py     <= translates volme reports
+4. traffic_count_loader.py  <= merges processed reports of any type into a master table
+5. traffic_count_pub.py     <= publishes master data to data.austintexas.gov (in-progress)
 
 The source code for the translation scripts is available here:
 https://github.com/cityofaustin/transportation-data-publishing/

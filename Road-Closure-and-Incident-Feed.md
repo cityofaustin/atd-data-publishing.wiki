@@ -1,0 +1,3 @@
+The Road Closure and Incident Feed contains information about current and historical road closures in the city of Austin, TX. 
+
+The feed is maintained by the City of Austin Traffic Management Center and is published as a [JSON file](https://data.austintexas.gov/dataset/Road-Closures-and-Incidents-Feed/fwsr-gb9r) that meets the Waze Closure and Incident Feed Specifications. This information is also available as a [tabular dataset](https://data.austintexas.gov/dataset/Road-Closures-and-Incidents/aki2-nu5c).

@@ -4,7 +4,7 @@ The traffic count data publishing tools load traffic count data collected from r
 - [Workflow](#workflow)
 - [Source Data](#source-data)
 - [Python Data Translation](#python-data-translation)
-- [Public Datasets](#public-data)
+- [Public Datasets](#public-datasets)
 
 
 ### Workflow

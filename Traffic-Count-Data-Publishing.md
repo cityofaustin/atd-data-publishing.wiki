@@ -1,5 +1,13 @@
 The traffic count data publishing tools load traffic count data collected from road tubes into a series of Esri ArcSDE feature classes as well as the [City of Austin's Open Data Portal](http://data.austintexas.gov). The core components of the tool are described below.
 
+### Contents
+- [Workflow](#workflow)
+- [Public Datasets](#public-data)
+- [Source Data](#source-data)
+- [Python Data Translation](#python-data-translation)
+
+
+### Workflow
 The general workflow of the processing is as follows:
 
 1. Traffic Engineer Technians export traffic count reports to a network fileshare.
@@ -7,12 +15,7 @@ The general workflow of the processing is as follows:
 3. An FME Server workspace loads the processed count reports into an Esri ArcSDE geodatabase.
 4. The CTM GEODATAPUSHER application synchronizes the file geodatabase with an enterprise ArcSDE feature class.
 
-### Contents
-- [Public Data](#public-data)
-- [Source Data](#source-data)
-- [Python Data Translation](#python-data-translation)
-
-### Public Data
+### Public Datasets
 Traffic count data are available in four datasets, each of which share a common "data file" and "site code". These fields can be used to join related records from each of the datasets.
 
  - [Study Locations](https://data.austintexas.gov/dataset/Traffic-Studies-Locations-BETA-/jqhg-imb3)

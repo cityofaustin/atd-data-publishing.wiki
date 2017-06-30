@@ -2,9 +2,9 @@ The traffic count data publishing tools load traffic count data collected from r
 
 ### Contents
 - [Workflow](#workflow)
-- [Public Datasets](#public-data)
 - [Source Data](#source-data)
 - [Python Data Translation](#python-data-translation)
+- [Public Datasets](#public-data)
 
 
 ### Workflow
@@ -14,14 +14,6 @@ The general workflow of the processing is as follows:
 2. A series of Python scripts translates and merge the traffic count reports into a database-friendly schema.
 3. An FME Server workspace loads the processed count reports into an Esri ArcSDE geodatabase.
 4. The CTM GEODATAPUSHER application synchronizes the file geodatabase with an enterprise ArcSDE feature class.
-
-### Public Datasets
-Traffic count data are available in four datasets, each of which share a common "data file" and "site code". These fields can be used to join related records from each of the datasets.
-
- - [Study Locations](https://data.austintexas.gov/dataset/Traffic-Studies-Locations-BETA-/jqhg-imb3)
- - [Vehicle Speed](https://data.austintexas.gov/dataset/Traffic-Studies-Speed-Reports-BETA-/et93-wr2y)
- - [Vehicle Volume](https://data.austintexas.gov/dataset/Traffic-Studies-Vehicle-Volume-Reports-BETA-/jasf-x4rx)
- - [Vehicle Classification](https://data.austintexas.gov/dataset/Traffic-Studies-Vehicle-Classification-Reports/2hke-by7g)
 
 ### Source Data
 Traffic engineer technicians process raw traffic count data collected from road tubes using the TimeMark VIAS softare. Using the VIAS software, the engineers export three traffic count reports in CSV format, each of which corresponds to a downstream feature class on GISMAINT1. The three traffic count report types are:
@@ -64,15 +56,10 @@ Where report_type is one of CLASSIFICATION, VOLUME, or SPEED.
 The translated traffic counts are merged into master tables located here:
 [path to data-friendly traffic count root directory]\MASTER_DATA\
 
-### FME Database Load
-TBD
+### Public Datasets
+Traffic count data are available in four datasets, each of which share a common "data file" and "site code". These fields can be used to join related records from each of the datasets.
 
-The FME server workspaces are maintained here:
-
-
-### GEODATAPUSH ArcSDE Synchronization
-TBD
-
-### DATABASE SCHEMA
-The database schema for each traffic count report type are available here:
-[path to data-friendly traffic count root directory]\SCHEMA
+ - [Study Locations](https://data.austintexas.gov/dataset/Traffic-Studies-Locations-BETA-/jqhg-imb3)
+ - [Vehicle Speed](https://data.austintexas.gov/dataset/Traffic-Studies-Speed-Reports-BETA-/et93-wr2y)
+ - [Vehicle Volume](https://data.austintexas.gov/dataset/Traffic-Studies-Vehicle-Volume-Reports-BETA-/jasf-x4rx)
+ - [Vehicle Classification](https://data.austintexas.gov/dataset/Traffic-Studies-Vehicle-Classification-Reports/2hke-by7g)

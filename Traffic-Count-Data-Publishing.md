@@ -16,7 +16,7 @@ The general workflow of the processing is as follows:
 4. The CTM GEODATAPUSHER application synchronizes the file geodatabase with an enterprise ArcSDE feature class.
 
 ### Source Data
-Traffic engineer technicians process raw traffic count data collected from road tubes using the TimeMark VIAS softare. Using the VIAS software, the engineers export three traffic count reports in CSV format, each of which corresponds to a dataset available on Austin Open Data Portal and Austin's enterprise GIS servers. The three traffic count report types are:
+Traffic engineer technicians process raw traffic count data collected from road tubes using the TimeMark VIAS softare. Using the VIAS software, the engineers export three traffic count reports in CSV format, each of which corresponds to a dataset available on Austin's open data portal and enterprise GIS servers. The three traffic count report types are:
 
 - Classification
 - Speed

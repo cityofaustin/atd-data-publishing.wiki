@@ -16,13 +16,13 @@ The general workflow of the processing is as follows:
 4. The CTM GEODATAPUSHER application synchronizes the file geodatabase with an enterprise ArcSDE feature class.
 
 ### Source Data
-Traffic engineer technicians process raw traffic count data collected from road tubes using the TimeMark VIAS softare. Using the VIAS software, the engineers export three traffic count reports in CSV format, each of which corresponds to a downstream feature class on GISMAINT1. The three traffic count report types are:
+Traffic engineer technicians process raw traffic count data collected from road tubes using the TimeMark VIAS softare. Using the VIAS software, the engineers export three traffic count reports in CSV format, each of which corresponds to a dataset available on Austin Open Data Portal and Austin's enterprise GIS servers. The three traffic count report types are:
 
 - Classification
 - Speed
 - Volume
 
-Each traffic count report shares a common 'Data File' and 'Site Code' identifier, which uniquely identify the traffic study. Engineer technicians export each of the three traffic count reports and store them in a network fileshare at
+In addition to the three report types, a fourth "locations" dataset is maintained by traffice engineer technicians on ArcGIS Online. Each traffic count report shares a common 'Data File' and 'Site Code' identifier, which uniquely identify the traffic study. Engineer technicians export each of the three traffic count reports and store them in a network fileshare at
 [path to unprocseed source files]\[study_year]
 
 The filename of each CSV report follows the pattern "data file name" +  "report type". For example, a traffic count with data file identifier "RambleLn802BlkBD" has three corresponding reports:

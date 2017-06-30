@@ -1,4 +1,4 @@
-The traffic count data publishing tools load traffic count data collected from road tubes into a series of Esri ArcSDE feature classes as well as the [City of Austin's Open Data Portal](http://data.austintexas.gov).
+The traffic count data publishing tools load traffic count data collected from road tubes into a series of Esri ArcSDE feature classes as well as the [City of Austin's Open Data Portal](http://data.austintexas.gov). The core components of the tool are described below.
 
 The general workflow of the processing is as follows:
 
@@ -8,10 +8,17 @@ The general workflow of the processing is as follows:
 4. The CTM GEODATAPUSHER application synchronizes the file geodatabase with an enterprise ArcSDE feature class.
 
 #### Contents
-- [Datasets](#datasets)
+- [Public Data](#public-data)
 - [Source Data](#source-data)
+- [Python Data Translation](#python-data-translation)
 
-The core components of the tool are described below.
+### Public Data
+Traffic count data are available in four datasets, each of which share a common "data file" and "site code". These fields can be used to join related records from each of the datasets.
+
+ - [Study Locations](https://data.austintexas.gov/dataset/Traffic-Studies-Locations-BETA-/jqhg-imb3)
+ - [Vehicle Speed](https://data.austintexas.gov/dataset/Traffic-Studies-Speed-Reports-BETA-/et93-wr2y)
+ - [Vehicle Volume](https://data.austintexas.gov/dataset/Traffic-Studies-Vehicle-Volume-Reports-BETA-/jasf-x4rx)
+ - [Vehicle Classification](https://data.austintexas.gov/dataset/Traffic-Studies-Vehicle-Classification-Reports/2hke-by7g)
 
 ### Source Data
 Traffic engineer technicians process raw traffic count data collected from road tubes using the TimeMark VIAS softare. Using the VIAS software, the engineers export three traffic count reports in CSV format, each of which corresponds to a downstream feature class on GISMAINT1. The three traffic count report types are:

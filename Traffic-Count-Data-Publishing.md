@@ -7,7 +7,7 @@ The general workflow of the processing is as follows:
 3. An FME Server workspace loads the processed count reports into an Esri ArcSDE geodatabase.
 4. The CTM GEODATAPUSHER application synchronizes the file geodatabase with an enterprise ArcSDE feature class.
 
-#### Contents
+### Contents
 - [Public Data](#public-data)
 - [Source Data](#source-data)
 - [Python Data Translation](#python-data-translation)

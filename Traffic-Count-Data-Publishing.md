@@ -11,7 +11,7 @@ The traffic count data publishing tools load traffic count data collected from r
 The general workflow of the processing is as follows:
 
 1. Traffic Engineer Technians export traffic count reports to a network fileshare.
-2. A series of Python scripts translates and merge the traffic count reports into a database-friendly schema.
+2. A series of Python scripts merge the traffic count reports into a database-friendly schema and publishes the data to Open Data Portal.
 3. An FME Server workspace loads the processed count reports into an Esri ArcSDE geodatabase.
 4. The CTM GEODATAPUSHER application synchronizes the file geodatabase with an enterprise ArcSDE feature class.
 

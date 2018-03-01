@@ -1,4 +1,3 @@
-#  Create a New Work Order (Markings, Non-Technician)
 ##### User Role Required: Viewer
 
 1. Login: http://transportation.austintexas.io/data-tracker/#home/work-orders-markings/

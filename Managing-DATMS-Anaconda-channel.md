@@ -17,7 +17,7 @@ All packages used in knackpy, tdutils and ATD data publishing project are availa
 
 #### Create conda installation package from pypi package
 
-If the package is not on pypi 
+If a package is not on any Anaconda channel, you will need to create an installer from a pypi package.
 
 Anaconda's instruction for building conda packages from pypi packages: [Building conda packages with conda skeleton](https://conda.io/docs/user-guide/tutorials/build-pkgs-skeleton.html). 
 

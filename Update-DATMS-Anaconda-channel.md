@@ -39,9 +39,12 @@ in the terminal
 anaconda login
 ```
 into the terminal.
+
 4. Enter the username and the password.
+
 5. type
 ```console
 anaconda upload {full name of the package with the extension}
 ```
+
 6. Sign in to the anaconda dashboard to verify if all packages are uploaded properly.
